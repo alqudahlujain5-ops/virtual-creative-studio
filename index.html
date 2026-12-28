@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virtual Creative Studio</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="room-decor" aria-hidden="true"><div class="ceiling-light"></div><div class="left-shelf"><span></span><span></span><span></span></div><div class="right-shelf"><i></i><i></i><i></i></div><div class="floor-lines"></div><div class="plant plant-left"><b></b><b></b><b></b></div><div class="plant plant-right"><b></b><b></b><b></b></div></div>
+<main class="studio">
+<div class="studio-label">VIRTUAL CREATIVE SPACE <span>•</span> IMMERSIVE ART ROOM</div>
+<header class="artwork-heading">My Artwork</header>
+<section class="workspace">
+<aside class="panel palette-panel" aria-label="Colour palette">
+<button class="swatch selected" data-color="#e53935" style="--swatch:#e53935" aria-label="Red"></button>
+<button class="swatch" data-color="#f39c12" style="--swatch:#f39c12" aria-label="Orange"></button>
+<button class="swatch" data-color="#f1d52b" style="--swatch:#f1d52b" aria-label="Yellow"></button>
+<button class="swatch" data-color="#e84393" style="--swatch:#e84393" aria-label="Pink"></button>
+<button class="swatch" data-color="#253bd5" style="--swatch:#253bd5" aria-label="Blue"></button>
+<button class="swatch" data-color="#20c6c8" style="--swatch:#20c6c8" aria-label="Cyan"></button>
+<button class="swatch" data-color="#22bd45" style="--swatch:#22bd45" aria-label="Green"></button>
+<button class="swatch" data-color="#b51bc9" style="--swatch:#b51bc9" aria-label="Purple"></button>
+</aside>
+<section class="canvas-wrap"><canvas id="artCanvas" width="1000" height="650" aria-label="Artwork canvas"></canvas></section>
+<aside class="panel tools-panel" aria-label="Tool panel">
+<button class="tool active" data-tool="brush">Brush</button><button class="tool" data-tool="eraser">Eraser</button><button class="tool" data-tool="selection">Selection</button>
+</aside></section>
+<nav class="panel action-panel"><button id="undoBtn">Undo</button><button id="redoBtn">Redo</button><button id="saveBtn">Save</button></nav>
+<div class="brush-indicator" aria-hidden="true"><span class="brush-tip"></span><span class="brush-handle"></span></div>
+<p class="status" id="status" role="status">Brush selected · Red selected</p>
+</main><script src="script.js"></script></body></html>
